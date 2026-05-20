@@ -26,7 +26,7 @@ export default function NavRadioSelector() {
     cursor: 'pointer',
   });
 
-  const label = (text: string, color: string): React.CSSProperties => ({
+  const label = (_text: string, color: string): React.CSSProperties => ({
     fontFamily: "'Rajdhani', sans-serif",
     fontSize: 10, color, letterSpacing: 2, marginBottom: 4,
     textTransform: 'uppercase' as const,

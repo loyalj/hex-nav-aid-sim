@@ -88,6 +88,6 @@ export const useSimStore = create<SimState>((set) => ({
   setSpeed:           (v)             => set(() => ({ speed: Math.round(clamp(v, 60, 500)) })),
   togglePlaying:      ()              => set(s => ({ playing: !s.playing })),
   pausePlaying:       ()              => set(() => ({ playing: false })),
-  setMapSeed:         (seed)          => set(() => ({ seed })),
+  setMapSeed:         (seed)          => set(() => ({ mapSeed: seed })),
   toggleTheme:        ()              => set(s => ({ theme: s.theme === 'dark' ? 'light' : 'dark' })),
 }));
