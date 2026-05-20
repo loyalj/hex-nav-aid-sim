@@ -130,7 +130,7 @@ export class MarkerSystem {
     );
     this.aircraftGroup.add(this.aircraftMesh);
 
-    new GLTFLoader().load('/low_poly_airplane.glb', (gltf) => {
+    new GLTFLoader().load(`${import.meta.env.BASE_URL}low_poly_airplane.glb`, (gltf) => {
       const model = gltf.scene;
       model.scale.setScalar(0.042);
       model.rotation.y = Math.PI;   // flip to face −Z (north)
