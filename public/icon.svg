@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="80" fill="#060a12"/>
+  <!-- Compass ring -->
+  <circle cx="256" cy="256" r="200" fill="none" stroke="#2a3a5a" stroke-width="8"/>
+  <circle cx="256" cy="256" r="180" fill="none" stroke="#1a2a3a" stroke-width="2"/>
+  <!-- Cardinal ticks -->
+  <line x1="256" y1="76" x2="256" y2="106" stroke="#8ab0d0" stroke-width="6" stroke-linecap="round"/>
+  <line x1="256" y1="406" x2="256" y2="436" stroke="#8ab0d0" stroke-width="6" stroke-linecap="round"/>
+  <line x1="76" y1="256" x2="106" y2="256" stroke="#8ab0d0" stroke-width="6" stroke-linecap="round"/>
+  <line x1="406" y1="256" x2="436" y2="256" stroke="#8ab0d0" stroke-width="6" stroke-linecap="round"/>
+  <!-- N label -->
+  <text x="256" y="68" text-anchor="middle" fill="#ff6060" font-family="Arial,sans-serif" font-size="44" font-weight="bold">N</text>
+  <!-- Aircraft (top-down silhouette) -->
+  <line x1="256" y1="168" x2="256" y2="330" stroke="#e0f0ff" stroke-width="14" stroke-linecap="round"/>
+  <line x1="168" y1="252" x2="344" y2="252" stroke="#e0f0ff" stroke-width="14" stroke-linecap="round"/>
+  <line x1="216" y1="318" x2="296" y2="318" stroke="#e0f0ff" stroke-width="10" stroke-linecap="round"/>
+  <!-- HDG bug indicator (orange) -->
+  <polygon points="256,76 242,56 270,56" fill="#ff8833"/>
+</svg>
